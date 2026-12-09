@@ -2,78 +2,42 @@
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ansh-bajpai-95237232b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshbajpai2005@gmail.com) 
 
+## 🌙 Meet Hearthmon — Your Little Desktop Companion
 
-# 🌙 Hearthmon
+\<p align="center">   \<img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/> \</p>
 
-> *An emotionally-aware desktop companion for developers.*
+**What if your desktop had a little life of its own?**
 
-<p align="center">
-  <a href="https://github.com/AnshBajpai05/Hearthmon-Trial_Beta">
-    <img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/>
-  </a>
-</p>
+Meet Hearthmon — an emotionally-aware Pokémon companion that lives on your desktop, grows alongside you, remembers your journey, and keeps you company through long coding sessions. 💚
 
-<p align="center"><em>Built to feel like building <strong>with someone</strong> — not being managed by software.</em></p>
-## 🚀 Try the Early Builder Beta
+### 🥺 Why do you need this cutie?
 
-Hearthmon is currently in an **active testing phase** — the full experience is still evolving.
+Because not every coding session needs another productivity tool.
 
-This is the **Early Builder Preview**: a chance to try Hearthmon before the final release and help shape what it becomes.
+Sometimes you just need a little friend around.
 
-If you've ever wished coding felt a little less lonely, or wanted a quiet companion beside long nights of building:
+- 🧠 **Memory-driven companionship** — remembers moments and builds a bond with you.
+- 🌱 **Grows alongside you** — evolves its personality through your shared journey.
+- 🏕️ **Living Pokémon habitats** — moods, animations, ambient environments, and little surprises.
+- ✨ **Classic & Alive modes** — choose how your companion experiences the desktop.
+- 💻 **Developer-aware presence** — understands parts of your coding journey without getting in your way.
 
-> **head to the beta repo and try it now 🌙**
+It's not here to manage you. It's here to make your desktop feel a little less lonely.
 
-### 👉 Download the Beta
+### 🚀 Bring your cutie home
 
-**Early Builder Build:**
-[Hearthmon Early Builder Beta](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta?utm_source=chatgpt.com)
+1. Visit the [Hearthmon Releases](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta/releases/latest) page.
+2. Download the latest Windows `.exe` installer from Assets.
+3. Install, launch, and meet your new companion!
 
-Inside you'll find:
+\<p align="center">
 
-* 🌙 **The current Hearthmon experience**
-* 🧠 **Memory-driven emotional companion system**
-* 🎨 **Classic + Alive rendering modes**
-* 🏕️ **Pokémon habitats, moods, and ambient presence**
-* ⚡ **The newest experiments and ongoing polish**
+**Your code has a debugger. Your desktop deserves a little friend.** 🌙
 
-⚠️ **This is an active testing build** — expect bugs, rough edges, strange moments, and fast iteration while Hearthmon grows.
+[💚 Get Hearthmon](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta/releases/latest) · [⭐ Explore the Project](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta)
 
-### 🛡️ Windows may show:
+\</p>
 
-> **"Windows protected your PC"**
-
-That's expected for unsigned indie apps.
-
-Click:
-
-```text
-More info → Run anyway
-```
-
-(Windows shows this because Hearthmon isn't code-signed yet — not because it's unsafe.)
-
-### 💛 Help Shape Hearthmon
-
-Found something weird?
-
-Have an idea?
-
-Want to discuss a moment that felt unexpectedly comforting?
-
-Please open an issue — even tiny things matter right now.
-
-**You can use GitHub Issues for:**
-
-* 🐞 **Bug reports**
-* ✨ **Feature ideas**
-* 💭 **Discussions & suggestions**
-* 💛 **Moments that genuinely felt magical (or emotionally off)**
-
-👉 **Issues & Feedback:**
-[Hearthmon Issues & Discussion](https://github.com/AnshBajpai05/Hearthmon/issues?utm_source=chatgpt.com)
-
-Every bug fixed, idea shared, and strange little Hearthmon moment helps shape the final experience.
 
 
 # 💻 Tech Stack:
