@@ -2,41 +2,45 @@
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ansh-bajpai-95237232b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshbajpai2005@gmail.com) 
 
-## 🌙 Meet Hearthmon — Your Little Desktop Companion
 
-\<p align="center">   \<img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/> \</p>
+# 🌙 Hearthmon
 
-**What if your desktop had a little life of its own?**
+> *An emotionally-aware desktop companion for developers.*
 
-Meet Hearthmon — an emotionally-aware Pokémon companion that lives on your desktop, grows alongside you, remembers your journey, and keeps you company through long coding sessions. 💚
+\<p align="center">   \<a href="[https://github.com/AnshBajpai05/Hearthmon-Trial_Beta](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta)">     \<img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/>   \</a> \</p>
 
-### 🥺 Why do you need this cutie?
+\<p align="center">\<em>Built to feel like building \<strong>with someone\</strong> — not being managed by software.\</em>\</p>
 
-Because not every coding session needs another productivity tool.
+## 💚 Meet Your New Little Companion
 
-Sometimes you just need a little friend around.
+Hearthmon is a Pokémon-inspired desktop companion that lives alongside you, remembers your journey, develops a bond with you, and brings a little warmth to your everyday coding sessions.
 
-- 🧠 **Memory-driven companionship** — remembers moments and builds a bond with you.
-- 🌱 **Grows alongside you** — evolves its personality through your shared journey.
-- 🏕️ **Living Pokémon habitats** — moods, animations, ambient environments, and little surprises.
-- ✨ **Classic & Alive modes** — choose how your companion experiences the desktop.
-- 💻 **Developer-aware presence** — understands parts of your coding journey without getting in your way.
+### 🥺 Why This Cutie?
 
-It's not here to manage you. It's here to make your desktop feel a little less lonely.
+Because coding gets lonely sometimes.
 
-### 🚀 Bring your cutie home
+- 🧠 **Memory-driven companionship** — Remembers moments and builds shared memories.
+- 🌱 **Emotional awareness** — Moods, interactions, and evolving personality.
+- 🏕️ **Living Pokémon habitats** — Beautiful environments and ambient animations.
+- 🎨 **Classic + Alive modes** — Two ways to experience your companion.
+- 💻 **Developer-aware presence** — Shares parts of your coding journey.
 
-1. Visit the [Hearthmon Releases](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta/releases/latest) page.
-2. Download the latest Windows `.exe` installer from Assets.
+Not another productivity tool. Just a little friend on your desktop. 🌙
+
+## 🚀 Bring Hearthmon Home
+
+1. Visit the [Hearthmon Repository](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta).
+2. Open **Releases** and download the latest Windows `.exe` installer.
 3. Install, launch, and meet your new companion!
 
 \<p align="center">
 
-**Your code has a debugger. Your desktop deserves a little friend.** 🌙
+**Your code has a debugger. Your desktop deserves a little friend.** 💚
 
-[💚 Get Hearthmon](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta/releases/latest) · [⭐ Explore the Project](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta)
+[⭐ Explore Hearthmon](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta) · [💬 Feedback & Issues](https://github.com/AnshBajpai05/Hearthmon/issues)
 
 \</p>
+
 
 
 
