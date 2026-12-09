@@ -1,15 +1,19 @@
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ansh-bajpai-95237232b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshbajpai2005@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansh-bajpai-95237232b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshbajpai2005@gmail.com) 
 
 
 # 🌙 Hearthmon
 
 > *An emotionally-aware desktop companion for developers.*
 
-\<p align="center">   \<a href="[https://github.com/AnshBajpai05/Hearthmon-Trial_Beta](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta)">     \<img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/AnshBajpai05/Hearthmon-Trial_Beta">
+    <img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/>
+  </a>
+</p>
 
-\<p align="center">\<em>Built to feel like building \<strong>with someone\</strong> — not being managed by software.\</em>\</p>
+<p align="center"><em>Built to feel like building <strong>with someone</strong> — not being managed by software.</em></p>
 
 ## 💚 Meet Your New Little Companion
 
@@ -33,13 +37,13 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 2. Open **Releases** and download the latest Windows `.exe` installer.
 3. Install, launch, and meet your new companion!
 
-\<p align="center">
+<div align="center">
 
 **Your code has a debugger. Your desktop deserves a little friend.** 💚
 
-[⭐ Explore Hearthmon](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta) · [💬 Feedback & Issues](https://github.com/AnshBajpai05/Hearthmon/issues)
+[⭐ Explore Hearthmon](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta) · [💬 Feedback & Issues](https://github.com/AnshBajpai05/Hearthmon-Trial_Beta/issues)
 
-\</p>
+</div>
 
 
 
