@@ -55,10 +55,14 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AnshBajpai05&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-stats-extended.vercel.app/api?username=AnshBajpai05&theme=dark&hide_border=false&include_all_commits=true&show=contributions&hide=commits,prs,contribs&hide_rank=true&show_icons=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=AnshBajpai05&theme=dark&hide_border=false)<br/>
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnshBajpai05&theme=github_dark)
-![](https://github-profile-trophy.vercel.app/?username=AnshBajpai05&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnshBajpai05/AnshBajpai05/output/snake-dark.svg" />
+  <img alt="Contribution graph as a snake" src="https://raw.githubusercontent.com/AnshBajpai05/AnshBajpai05/output/snake.svg" />
+</picture>
 
 
 ### ✍️ Random Dev Quote
