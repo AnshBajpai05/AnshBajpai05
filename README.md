@@ -57,6 +57,7 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 # 📊 GitHub Stats:
 ![](https://github-stats-extended.vercel.app/api?username=AnshBajpai05&theme=dark&hide_border=false&include_all_commits=true&show=contributions&hide=commits,prs,contribs&hide_rank=true&show_icons=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=AnshBajpai05&theme=dark&hide_border=false)<br/>
+<a href="https://github.com/Polyvoices"><img alt="Work in Polyvoices (private repositories included)" src="https://raw.githubusercontent.com/Polyvoices/.github/main/stats/AnshBajpai05.svg" /></a><br/>
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnshBajpai05&theme=github_dark)
 
 <picture>
