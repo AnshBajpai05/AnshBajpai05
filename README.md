@@ -67,10 +67,5 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 </picture>
 
 
-### ⏱️ Coding time this week
-<!--START_SECTION:waka-->
-_Coding time from WakaTime appears here once tracking starts._
-<!--END_SECTION:waka-->
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
