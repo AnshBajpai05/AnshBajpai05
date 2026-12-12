@@ -61,6 +61,3 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 <a href="https://github.com/Polyvoices"><img alt="Work in Polyvoices (private repositories included)" src="https://raw.githubusercontent.com/Polyvoices/.github/main/stats/AnshBajpai05.svg" /></a><br/>
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnshBajpai05&theme=github_dark)
 
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
