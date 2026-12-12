@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/AnshBajpai05/Hearthmon-Trial_Beta">
-    <img src="./assets/hearthmon-status.svg?v=1796822585" width="750"/>
+    <img src="./assets/hearthmon-status.svg?v=1797092597" width="750"/>
   </a>
 </p>
 
@@ -60,4 +60,3 @@ Not another productivity tool. Just a little friend on your desktop. 🌙
 <a href="https://github.com/WePrepare"><img alt="Work in WePrepare (private repositories included)" src="https://raw.githubusercontent.com/WePrepare/.github/main/stats/AnshBajpai05.svg" /></a><br/>
 <a href="https://github.com/Polyvoices"><img alt="Work in Polyvoices (private repositories included)" src="https://raw.githubusercontent.com/Polyvoices/.github/main/stats/AnshBajpai05.svg" /></a><br/>
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnshBajpai05&theme=github_dark)
-
