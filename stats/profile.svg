@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="237" viewBox="0 0 495 237" role="img" aria-label="Ansh Bajpai (AB05)'s GitHub stats, rank B+">
+<style>
+.title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff; }
+.note { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; }
+.stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #9f9f9f; }
+.value { fill: #ffffff; }
+.level { font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff; }
+.pct { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; }
+</style>
+<rect x="0.5" y="0.5" rx="4.5" width="494" height="236" fill="#151515" stroke="#e4e2e2"/>
+<text x="25" y="35" class="title">Ansh Bajpai (AB05)'s GitHub Stats</text>
+<text x="25" y="55" class="note">Private work in WePrepare and Polyvoices included</text>
+<g transform="translate(25,82)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Total stars earned:</text><text x="230" y="0" class="stat value">22</text></g>
+<g transform="translate(25,107)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Total commits:</text><text x="230" y="0" class="stat value">1,629</text></g>
+<g transform="translate(25,132)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests opened:</text><text x="230" y="0" class="stat value">228</text></g>
+<g transform="translate(25,157)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests merged:</text><text x="230" y="0" class="stat value">197</text></g>
+<g transform="translate(25,182)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Issues opened:</text><text x="230" y="0" class="stat value">6</text></g>
+<g transform="translate(405.0,132.5)">
+  <circle r="40" fill="none" stroke="#79ff97" stroke-opacity="0.2" stroke-width="6"/>
+  <circle r="40" fill="none" stroke="#79ff97" stroke-width="6" stroke-linecap="round"
+          stroke-dasharray="251.33" stroke-dashoffset="122.17" transform="rotate(-90)"/>
+  <text y="2" class="level" text-anchor="middle" dominant-baseline="central">B+</text>
+  <text y="60" class="pct" text-anchor="middle">top 49%</text>
+</g>
+</svg>
