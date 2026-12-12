@@ -36,7 +36,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd dist
+          # dist/ belongs to root (made inside the action's container): publish from a copy
+          mkdir out && cp dist/snake.svg dist/snake-dark.svg out/ && cd out
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
