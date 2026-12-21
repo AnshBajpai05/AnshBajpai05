@@ -11,15 +11,15 @@
 <text x="25" y="35" class="title">Ansh Bajpai (AB05)'s GitHub Stats</text>
 <text x="25" y="55" class="note">Private work in WePrepare and Polyvoices included</text>
 <g transform="translate(25,82)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Total stars earned:</text><text x="230" y="0" class="stat value">22</text></g>
-<g transform="translate(25,107)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Total commits:</text><text x="230" y="0" class="stat value">1,888</text></g>
-<g transform="translate(25,132)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests opened:</text><text x="230" y="0" class="stat value">310</text></g>
-<g transform="translate(25,157)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests merged:</text><text x="230" y="0" class="stat value">303</text></g>
+<g transform="translate(25,107)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Total commits:</text><text x="230" y="0" class="stat value">1,910</text></g>
+<g transform="translate(25,132)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests opened:</text><text x="230" y="0" class="stat value">329</text></g>
+<g transform="translate(25,157)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests merged:</text><text x="230" y="0" class="stat value">322</text></g>
 <g transform="translate(25,182)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests reviewed:</text><text x="230" y="0" class="stat value">9</text></g>
 <g transform="translate(25,207)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Issues opened:</text><text x="230" y="0" class="stat value">6</text></g>
 <g transform="translate(405.0,145.0)">
   <circle r="40" fill="none" stroke="#79ff97" stroke-opacity="0.2" stroke-width="6"/>
   <circle r="40" fill="none" stroke="#79ff97" stroke-width="6" stroke-linecap="round"
-          stroke-dasharray="251.33" stroke-dashoffset="98.12" transform="rotate(-90)"/>
+          stroke-dasharray="251.33" stroke-dashoffset="97.75" transform="rotate(-90)"/>
   <text y="2" class="level" text-anchor="middle" dominant-baseline="central">B+</text>
   <text y="60" class="pct" text-anchor="middle">top 39%</text>
 </g>
