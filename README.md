@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/AnshBajpai05/Hearthmon-Trial_Beta">
-    <img src="./assets/hearthmon-status.svg?v=1797092597" width="750"/>
+    <img src="./assets/hearthmon-status.svg?v=1798885433" width="750"/>
   </a>
 </p>
 
